@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 # PhishGuard 🛡️
 
@@ -132,3 +133,7 @@ Developed as a first-year cybersecurity learning project.
 ## Project Status
 
 Version 1.0 – Initial working implementation.
+=======
+# PhishGuard
+Python-based Phishing URL Detection System
+>>>>>>> d93e7d93ddeeb02651f2e918718066b864bd557d

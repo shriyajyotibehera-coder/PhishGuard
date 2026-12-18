@@ -1,51 +1,39 @@
-<<<<<<< HEAD
+# 🛡️ PhishGuard – Phishing URL Detection System
 
-# PhishGuard 🛡️
+PhishGuard is a beginner-friendly cybersecurity project developed using Python and Flask. It analyzes URLs using rule-based detection techniques to identify suspicious characteristics that may indicate a phishing attempt.
 
-### Pause Before You Click.
+The goal of this project is to help users recognize potentially unsafe URLs and understand common phishing indicators.
 
-PhishGuard is a beginner-friendly cybersecurity project designed to analyse website URLs and identify potentially suspicious characteristics using Python-based detection rules.
+## 🚀 Features
 
-## About the Project
+- URL analysis using rule-based detection.
+- Risk score to indicate the level of URL suspicion.
+- Identification of suspicious URL characteristics.
+- Warning indicators to help users understand potential risks.
+- Simple and user-friendly web interface.
+- Unit testing using Python's `unittest` framework.
 
-Phishing is a common cybersecurity threat in which attackers use deceptive links to trick users into sharing sensitive information.
-
-PhishGuard aims to improve phishing awareness by analysing URL structures and presenting understandable risk indicators.
-
-## Features
-
-- URL input and validation
-- HTTP and HTTPS checking
-- IP address detection
-- Suspicious keyword detection
-- Punycode domain detection
-- URL shortener detection
-- Multiple subdomain detection
-- Unusual port detection
-- Long hostname detection
-- Risk score calculation
-- Risk level classification
-- Detection explanations
-
-## Technologies Used
+## 🛠️ Technologies Used
 
 | Technology | Purpose |
 |---|---|
-| HTML | Website structure |
+| Python | Backend logic and URL analysis |
+| Flask | Web application framework |
+| HTML | Webpage structure |
 | CSS | Website styling |
-| JavaScript | Frontend interaction |
-| Python | Detection engine |
-| Flask | Backend framework |
-| unittest | Automated testing |
+| JavaScript | Frontend interactions |
+| Git & GitHub | Version control and project hosting |
+| unittest | Testing the detection logic |
 
-## Project Structure
+## 📁 Project Structure
 
+```text
 PhishGuard/
 │
 ├── app.py
 ├── detector.py
-├── requirements.txt
 ├── README.md
+├── requirements.txt
 ├── .gitignore
 │
 ├── templates/
@@ -59,81 +47,89 @@ PhishGuard/
 │
 └── tests/
     └── test_detector.py
+```
 
-## Installation
+## ⚙️ Installation and Setup
 
-1. Clone the repository:
+### 1. Clone the repository
 
-   git clone YOUR_GITHUB_REPOSITORY_URL
+```bash
+git clone https://github.com/shriyajyotibehera-coder/PhishGuard.git
+```
 
-2. Open the project folder:
+### 2. Navigate to the project folder
 
-   cd PhishGuard
+```bash
+cd PhishGuard
+```
 
-3. Create a virtual environment:
+### 3. Create a virtual environment
 
-   python -m venv .venv
+```bash
+python -m venv .venv
+```
 
-4. Activate the environment on Windows:
+### 4. Activate the virtual environment
 
-   .venv\Scripts\Activate.ps1
+For Windows PowerShell:
 
-5. Install dependencies:
+```powershell
+.venv\Scripts\Activate
+```
 
-   python -m pip install -r requirements.txt
+### 5. Install dependencies
 
-6. Run the application:
+```bash
+pip install -r requirements.txt
+```
 
-   python app.py
+### 6. Run the application
 
-7. Open your browser:
+```bash
+python app.py
+```
 
-   http://127.0.0.1:5000
+Open the local address displayed in your terminal in a web browser.
 
-## Run Automated Tests
+## 🧪 Testing
 
-Execute:
+Run the unit tests using:
 
+```bash
 python -m unittest discover -s tests -v
+```
 
-## Risk Classification
+The project currently includes 15 unit tests for the URL detection logic.
 
-| Score | Risk Level |
-|---|---|
-| 0–24 | Low |
-| 25–49 | Medium |
-| 50–100 | High |
+## 🔍 How It Works
 
-The score is based on predefined heuristic rules.
+1. The user enters a URL into the web application.
+2. The Flask backend receives the URL.
+3. The detection module examines suspicious URL characteristics using predefined rules.
+4. A risk score and warning indicators are generated.
+5. The results are displayed on the website.
 
-## Important Disclaimer
+## 🔮 Future Improvements
 
-PhishGuard is an educational cybersecurity project.
+- Improve phishing detection accuracy.
+- Integrate threat intelligence sources.
+- Explore machine learning-based detection.
+- Add a database for storing analysis history.
+- Improve URL analysis and reporting.
 
-It does not guarantee that a website is safe or malicious.
+## ⚠️ Disclaimer
 
-It does not currently use machine learning, external threat intelligence databases, or live website inspection.
+PhishGuard is an educational cybersecurity project. Its rule-based analysis is not guaranteed to detect every phishing URL or determine whether a website is safe. Do not use its results as the sole basis for security decisions.
 
-A low risk score does not guarantee website safety.
+## 👩‍💻 Developer
 
-## Future Improvements
+**Shriya Jyoti Behera**
 
-- Integration with threat intelligence APIs
-- Improved phishing URL detection
-- Machine learning-based classification
-- Domain reputation analysis
-- Advanced reporting
-- Cloud deployment
-- Enhanced cybersecurity monitoring
+B.Tech CSE – Cybersecurity  
+ITER, SOA University
 
-## Author
+**Project:** PhishGuard – Phishing URL Detection System
 
-Developed as a first-year cybersecurity learning project.
+---
 
-## Project Status
-
-Version 1.0 – Initial working implementation.
-=======
-# PhishGuard
-Python-based Phishing URL Detection System
->>>>>>> d93e7d93ddeeb02651f2e918718066b864bd557d
+⭐ If you find this project interesting, consider giving the repository a star!

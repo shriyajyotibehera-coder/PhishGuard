@@ -133,10 +133,11 @@ ITER, SOA University
 ---
 
 ⭐ If you find this project interesting, consider giving the repository a star!
+
 ## 📸 Screenshots
 
 ### Homepage
-![PhishGuard Homepage](screenshots/homepage.png)
+![PhishGuard Homepage](Screenshots/Homepage.png)
 
 ### Detection Result
-![PhishGuard Detection Result](screenshots/detection-result.png)
+![PhishGuard Detection Result](Screenshots/Detection-result.png)

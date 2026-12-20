@@ -57,4 +57,4 @@ def scan_url():
 # Start Flask server
 if __name__ == "__main__":
 
-    app.run(debug=True)
+   app.run(host="127.0.0.1", port=62557, debug=False)
